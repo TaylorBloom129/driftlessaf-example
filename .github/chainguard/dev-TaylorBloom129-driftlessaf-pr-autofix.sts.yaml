@@ -1,0 +1,7 @@
+issuer: https://accounts.google.com
+subject: "106295487185463327059"
+
+permissions:
+  pull_requests: write
+  contents: read
+  checks: write
